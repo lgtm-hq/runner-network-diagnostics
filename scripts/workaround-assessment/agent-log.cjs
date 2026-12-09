@@ -13,7 +13,7 @@ function event(line) {
     return null;
   }
   const timestamp = Date.parse(match[1]);
-  if (!Number.isFinite(timestamp)) throw new Error("unparseable timestamp in agent event");
+  if (!Number.isFinite(timestamp)) throw new Error("unparsable timestamp in agent event");
   return { line: line.trim(), second: Math.floor(timestamp / 1000), text: match[2] };
 }
 function blankConnection(record) {
