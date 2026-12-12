@@ -13,7 +13,7 @@ jobs:
   validate:
     # prettier keeps one space before the version comment; yamllint wants two.
     # yamllint disable-line rule:line-length rule:comments
-    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-validate.yml@3323bedd7965d9e7bf5f3867d6a5ceca45534129 # v0.120.0
+    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-validate.yml@68cbc1bae09911df48d3e67e060d2bbfdd44d8c9 # v0.121.1
     permissions:
       contents: read
       # GitHub validates the optional nested publisher's permissions even when
