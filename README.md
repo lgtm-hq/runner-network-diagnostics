@@ -1,5 +1,10 @@
 # Runner network diagnostics
 
+> **Archived (2026-12-22):** This repository is archived and retained read-only as an evidence
+> bundle for [lgtm-hq/lgtm-ci#1203](https://github.com/lgtm-hq/lgtm-ci/issues/1203). It was created
+> solely for bounded runner DNS and egress diagnostics, ships no production code, and no further
+> diagnostic runs or changes are planned here.
+
 This repository investigates one problem: on some GitHub-hosted `ubuntu-24.04` runners in `westus2`,
 jobs that use [step-security/harden-runner](https://github.com/step-security/harden-runner) in block
 mode lose their DNS path through the hardener's agent. Git, API and runner result traffic is then
